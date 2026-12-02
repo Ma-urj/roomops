@@ -1,0 +1,21 @@
+{
+  "name": "roomops",
+  "version": "1.0.0",
+  "description": "RoomOps - AV & workspace technology operations platform: monitoring, remote control, workflow automation, room readiness, asset management, remote support and analytics.",
+  "type": "module",
+  "main": "server/index.js",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch server/index.js",
+    "seed": "node --disable-warning=ExperimentalWarning server/seed.js --force",
+    "reset": "node --disable-warning=ExperimentalWarning server/seed.js --force"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "optionalDependencies": {
+    "@anthropic-ai/sdk": "^1.16.0"
+  }
+}
